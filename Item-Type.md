@@ -10,3 +10,5 @@ This entry documents the type "item". It consists of various attributes:
 Operations:
 
 - TotalPrice: Price of all units of the item
+
+These Attributes are represented in a JSON-Document respectively.
